@@ -105,7 +105,7 @@ body{
     linear-gradient(
     rgba(0,0,0,0.55),
     rgba(0,0,0,0.75)),
-    url("images/hero-bg.jpg");
+    url("hero-bg.jpg");
 
     background-size:cover;
     background-position:center;
